@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="template" client="site" method="upgrade">
+    <name>[template_name]</name>
+    <version>1.0.0</version>
+    <creationDate>October 14, 2025</creationDate>
+    <author>Gileba</author>
+    <authorEmail>info@gileba.be</authorEmail>
+    <authorUrl>https://gileba.be</authorUrl>
+    <copyright>Copyright (C) 2025 Gileba. All rights reserved.</copyright>
+    <license>GNU General Public License version 2 or later</license>
+    <description>TPL_[TEMPLATE_NAME]_XML_DESCRIPTION</description>
+
+    <files>
+        <filename>index.php</filename>
+        <filename>error.php</filename>
+        <filename>joomla.asset.json</filename>
+        <filename>templateDetails.xml</filename>
+        <filename>template_preview.png</filename>
+        <filename>template_thumbnail.png</filename>
+        <folder>css</folder>
+        <folder>scss</folder>
+        <folder>js</folder>
+        <folder>images</folder>
+        <folder>fonts</folder>
+        <folder>language</folder>
+        <folder>html</folder>
+    </files>
+
+    <positions>
+        <position>navigation</position>
+        <position>sidebar-left</position>
+        <position>sidebar-right</position>
+        <position>main-top</position>
+        <position>main-bottom</position>
+        <position>footer</position>
+        <position>debug</position>
+    </positions>
+
+    <config>
+        <fields name="params">
+            <fieldset name="advanced">
+                <!-- Logo Settings -->
+                <field
+                    name="logoFile"
+                    type="media"
+                    label="TPL_[TEMPLATE_NAME]_LOGO_FILE_LABEL"
+                    description="TPL_[TEMPLATE_NAME]_LOGO_FILE_DESC"
+                />
+                
+                <field
+                    name="logoAlt"
+                    type="text"
+                    label="TPL_[TEMPLATE_NAME]_LOGO_ALT_LABEL"
+                    description="TPL_[TEMPLATE_NAME]_LOGO_ALT_DESC"
+                    default="[Template Name]"
+                />
+            </fieldset>
+        </fields>
+    </config>
+</extension>
+

@@ -1,0 +1,9 @@
+# Nova editor
+.nova/
+
+# macOS
+.DS_Store
+
+# Archives
+*.zip
+
