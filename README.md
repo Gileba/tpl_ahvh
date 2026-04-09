@@ -1,4 +1,4 @@
-# [Template Name] Joomla 6 Template
+# AHVH Joomla 6 Template
 
 Modern, responsive Joomla 6 template.
 
@@ -23,12 +23,12 @@ Modern, responsive Joomla 6 template.
 4. Click **Browse** and select the template ZIP file
 5. Click **Upload & Install**
 6. Navigate to **System → Site Templates**
-7. Select **[template_name]** and click **Default** to activate
+7. Select **ahvh** and click **Default** to activate
 
 ### Method 2: Manual Installation
 
 1. Extract the template files
-2. Upload the `tpl_[template_name]` folder to `/templates/` directory
+2. Upload the `tpl_ahvh` folder to `/templates/` directory
 3. Log in to Joomla administrator
 4. Navigate to **System → Discover**
 5. Click **Discover** button
@@ -39,7 +39,7 @@ Modern, responsive Joomla 6 template.
 
 ### Template Parameters
 
-Access template parameters via **System → Site Templates → [template_name] → Options**
+Access template parameters via **System → Site Templates → ahvh → Options**
 
 #### Logo Settings
 - **Logo Image**: Upload your site logo
@@ -74,7 +74,7 @@ The template includes the following module positions:
 ## Repository Structure
 
 ```
-tpl_[template_name]/
+tpl_ahvh/
 ├── src/                  # Template source files
 │   ├── scss/
 │   │   ├── main.scss         # Main stylesheet (source)
@@ -87,11 +87,11 @@ tpl_[template_name]/
 │   ├── js/                   # Folder for custom JavaScript
 │   ├── language/
 │   │   ├── en-GB/
-│   │   │   ├── tpl_[template_name].ini
-│   │   │   └── tpl_[template_name].sys.ini
+│   │   │   ├── tpl_ahvh.ini
+│   │   │   └── tpl_ahvh.sys.ini
 │   │   └── nl-NL/
-│   │       ├── tpl_[template_name].ini
-│   │       └── tpl_[template_name].sys.ini
+│   │       ├── tpl_ahvh.ini
+│   │       └── tpl_ahvh.sys.ini
 │   ├── images/               # Template images
 │   ├── fonts/                # Custom fonts
 │   ├── html/                 # Component overrides
@@ -224,7 +224,7 @@ Use the provided build script:
 Or manually create a ZIP from the src directory:
 
 ```bash
-cd src && zip -r ../tpl_[template_name].zip * -x "*.git*" "*.DS_Store" && cd ..
+cd src && zip -r ../tpl_ahvh.zip * -x "*.git*" "*.DS_Store" && cd ..
 ```
 
 ## Support

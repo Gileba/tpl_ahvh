@@ -1,33 +1,33 @@
 {
   "$schema": "https://developer.joomla.org/schemas/json-schema/web_assets.json",
-  "name": "[template_name]",
+  "name": "ahvh",
   "version": "1.0.0-dev.1",
-  "description": "Web Assets for [Template Name] Template",
+  "description": "Web Assets for AHVH Template",
   "license": "GPL-2.0-or-later",
   "assets": [
     {
-      "name": "template.[template_name].main.css",
+      "name": "template.ahvh.main.css",
       "type": "style",
       "uri": "css/main.css"
     },
     {
-      "name": "template.[template_name].custom.css",
+      "name": "template.ahvh.custom.css",
       "type": "style",
       "uri": "css/custom.css",
       "dependencies": [
-        "template.[template_name].main.css"
+        "template.ahvh.main.css"
       ]
     },
     {
-      "name": "template.[template_name].error.css",
+      "name": "template.ahvh.error.css",
       "type": "style",
       "uri": "css/error.css",
       "dependencies": [
-        "template.[template_name].main.css"
+        "template.ahvh.main.css"
       ]
     },
     {
-      "name": "template.[template_name].mobile-menu.js",
+      "name": "template.ahvh.mobile-menu.js",
       "type": "script",
       "uri": "js/mobile-menu.js",
       "attributes": {

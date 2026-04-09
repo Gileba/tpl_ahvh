@@ -1,7 +1,7 @@
 #!/bin/bash
 
 ##
-# Build script for [Template Name] Joomla Template
+# Build script for AHVH Joomla Template
 # Creates a distributable ZIP package from the src directory
 ##
 
@@ -12,13 +12,13 @@ YELLOW='\033[1;33m'
 NC='\033[0m' # No Color
 
 # Configuration
-TEMPLATE_NAME="tpl_[template_name]"
+TEMPLATE_NAME="tpl_ahvh"
 SRC_DIR="src"
 BUILD_DIR="build"
 OUTPUT_FILE="${TEMPLATE_NAME}.zip"
 
 echo -e "${GREEN}==================================${NC}"
-echo -e "${GREEN}[Template Name] Template Build Script${NC}"
+echo -e "${GREEN}AHVH Template Build Script${NC}"
 echo -e "${GREEN}==================================${NC}"
 echo ""
 

@@ -81,9 +81,9 @@ All assets defined in `joomla.asset.json`:
 
 **No manual registration** in PHP files, just:
 ```php
-$wa->useStyle('template.[template_name].main.css')
-   ->useStyle('template.[template_name].custom.css')
-   ->useScript('template.[template_name].mobile-menu.js');
+$wa->useStyle('template.ahvh.main.css')
+   ->useStyle('template.ahvh.custom.css')
+   ->useScript('template.ahvh.mobile-menu.js');
 ```
 
 ### 10. Error Pages Match Main Template
@@ -116,11 +116,11 @@ src/
 │   └── .gitkeep
 ├── language/
 │   ├── en-GB/
-│   │   ├── tpl_[template_name].ini
-│   │   └── tpl_[template_name].sys.ini
+│   │   ├── tpl_ahvh.ini
+│   │   └── tpl_ahvh.sys.ini
 │   └── nl-NL/
-│       ├── tpl_[template_name].ini
-│       └── tpl_[template_name].sys.ini
+│       ├── tpl_ahvh.ini
+│       └── tpl_ahvh.sys.ini
 ├── images/
 ├── fonts/
 ├── html/                       # Component/module overrides

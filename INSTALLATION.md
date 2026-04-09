@@ -1,6 +1,6 @@
 # Installation Guide
 
-## [Template Name] Joomla 6 Template
+## AHVH Joomla 6 Template
 
 ### Prerequisites
 
@@ -14,7 +14,7 @@ Before installing, ensure you have:
 #### Option 1: Install via Joomla Administrator (Recommended)
 
 1. **Prepare the Template Package**
-   - Download the pre-built `tpl_[template_name].zip` file
+   - Download the pre-built `tpl_ahvh.zip` file
    - Or build it yourself using `./build.sh` from the repository root
    - Ensure the ZIP contains all template files from the `src/` directory
 
@@ -25,13 +25,13 @@ Before installing, ensure you have:
 3. **Install the Template**
    - Go to **System → Install → Extensions**
    - Click the **Upload Package File** tab
-   - Click **Browse** and select the `tpl_[template_name].zip` file
+   - Click **Browse** and select the `tpl_ahvh.zip` file
    - Click **Upload & Install**
    - Wait for the confirmation message
 
 4. **Set as Default Template**
    - Navigate to **System → Site Templates**
-   - Find **[template_name]** in the list
+   - Find **ahvh** in the list
    - Click on the template name
    - Click the **Default** button (yellow star icon)
 
@@ -40,27 +40,27 @@ Before installing, ensure you have:
 1. **Upload Template Files**
    - Connect to your server via FTP/SFTP
    - Navigate to `/templates/` directory
-   - Create a new folder named `tpl_[template_name]`
-   - Upload all files from the repository's `src/` directory into `/templates/tpl_[template_name]/`
+   - Create a new folder named `tpl_ahvh`
+   - Upload all files from the repository's `src/` directory into `/templates/tpl_ahvh/`
    - Ensure all files and folders are transferred correctly
 
 2. **Discover and Install**
    - Log in to Joomla administrator
    - Go to **System → Discover**
    - Click the **Discover** button
-   - Find **[template_name]** in the list
+   - Find **ahvh** in the list
    - Select it and click **Install**
 
 3. **Set as Default**
    - Go to **System → Site Templates**
-   - Find **[template_name]** and click on it
+   - Find **ahvh** and click on it
    - Click the **Default** button
 
 ### Post-Installation Configuration
 
 #### 1. Configure Template Parameters
 
-- Go to **System → Site Templates → [template_name]**
+- Go to **System → Site Templates → ahvh**
 - Click **Options** or the template name to edit parameters
 - Configure:
   - Logo settings
@@ -84,7 +84,7 @@ Before installing, ensure you have:
 For better template management:
 - Create `template_preview.png` (300x225px)
 - Create `template_thumbnail.png` (200x150px)
-- Upload to `/templates/tpl_[template_name]/` directory
+- Upload to `/templates/tpl_ahvh/` directory
 - (Replace the .placeholder files in the `src/` directory if building from source)
 
 ### Verification
@@ -157,7 +157,7 @@ If you need to remove the template:
 
 2. **Uninstall the Template**
    - Go to **System → Manage → Extensions**
-   - Find **[template_name]** in the list
+   - Find **ahvh** in the list
    - Select it and click **Uninstall**
 
 **Note**: Uninstalling will delete all template files. Backup any customizations first!

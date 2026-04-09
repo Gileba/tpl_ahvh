@@ -1,7 +1,7 @@
 <?php
 /**
  * @package     Joomla.Site
- * @subpackage  Templates.[template name]
+ * @subpackage  Templates.ahvh
  *
  * @copyright   Copyright (C) 2025 Gileba. All rights reserved.
  * @license     GNU General Public License version 2 or later; see LICENSE.txt
@@ -23,7 +23,7 @@ $input = $app->input;
 // Get template parameters
 $params        = $app->getTemplate(true)->params;
 $logo          = $params->get('logoFile');
-$logoAlt       = $params->get('logoAlt', '[Template Name]');
+$logoAlt       = $params->get('logoAlt', 'AHVH');
 $sitename      = htmlspecialchars($app->get('sitename'), ENT_QUOTES, 'UTF-8');
 
 // Detecting Active Variables
@@ -36,9 +36,9 @@ $menu     = $app->getMenu()->getActive();
 $pageclass = $menu !== null ? $menu->getParams()->get('pageclass_sfx', '') : '';
 
 // Load template assets from joomla.asset.json
-$wa->useStyle('template.[template_name].main.css')
-   ->useStyle('template.[template_name].custom.css')
-   ->useScript('template.[template_name].mobile-menu.js');
+$wa->useStyle('template.ahvh.main.css')
+   ->useStyle('template.ahvh.custom.css')
+   ->useScript('template.ahvh.mobile-menu.js');
 
 // Body classes
 $bodyClasses = [
@@ -77,7 +77,7 @@ $bodyClasses = [
 
                 <!-- Navigation -->
                 <?php if ($this->countModules('navigation')) : ?>
-                <nav class="site-navigation" role="navigation" aria-label="<?php echo Text::_('TPL_[TEMPLATE_NAME]_MAIN_MENU'); ?>">
+                <nav class="site-navigation" role="navigation" aria-label="<?php echo Text::_('TPL_AHVH_MAIN_MENU'); ?>">
                     <jdoc:include type="modules" name="navigation" style="none" />
                 </nav>
                 <?php endif; ?>

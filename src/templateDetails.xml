@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <extension type="template" client="site" method="upgrade">
-    <name>[template_name]</name>
+    <name>ahvh</name>
     <version>1.0.0</version>
     <creationDate>October 14, 2025</creationDate>
     <author>Gileba</author>
@@ -8,7 +8,7 @@
     <authorUrl>https://gileba.be</authorUrl>
     <copyright>Copyright (C) 2025 Gileba. All rights reserved.</copyright>
     <license>GNU General Public License version 2 or later</license>
-    <description>TPL_[TEMPLATE_NAME]_XML_DESCRIPTION</description>
+    <description>TPL_AHVH_XML_DESCRIPTION</description>
 
     <files>
         <filename>index.php</filename>
@@ -43,16 +43,16 @@
                 <field
                     name="logoFile"
                     type="media"
-                    label="TPL_[TEMPLATE_NAME]_LOGO_FILE_LABEL"
-                    description="TPL_[TEMPLATE_NAME]_LOGO_FILE_DESC"
+                    label="TPL_AHVH_LOGO_FILE_LABEL"
+                    description="TPL_AHVH_LOGO_FILE_DESC"
                 />
                 
                 <field
                     name="logoAlt"
                     type="text"
-                    label="TPL_[TEMPLATE_NAME]_LOGO_ALT_LABEL"
-                    description="TPL_[TEMPLATE_NAME]_LOGO_ALT_DESC"
-                    default="[Template Name]"
+                    label="TPL_AHVH_LOGO_ALT_LABEL"
+                    description="TPL_AHVH_LOGO_ALT_DESC"
+                    default="AHVH"
                 />
             </fieldset>
         </fields>

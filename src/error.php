@@ -1,7 +1,7 @@
 <?php
 /**
  * @package     Joomla.Site
- * @subpackage  Templates.[template name]
+ * @subpackage  Templates.ahvh
  *
  * @copyright   Copyright (C) 2025 Gileba. All rights reserved.
  * @license     GNU General Public License version 2 or later; see LICENSE.txt
@@ -21,13 +21,13 @@ $wa    = $this->getWebAssetManager();
 // Get template parameters
 $params   = $app->getTemplate(true)->params;
 $logo     = $params->get('logoFile');
-$logoAlt  = $params->get('logoAlt', '[Template Name]');
+$logoAlt  = $params->get('logoAlt', 'AHVH');
 $sitename = htmlspecialchars($app->get('sitename'), ENT_QUOTES, 'UTF-8');
 
 // Load template assets from joomla.asset.json
-$wa->useStyle('template.[template_name].main.css')
-   ->useStyle('template.[template_name].error.css')
-   ->useScript('template.[template_name].mobile-menu.js');
+$wa->useStyle('template.ahvh.main.css')
+   ->useStyle('template.ahvh.error.css')
+   ->useScript('template.ahvh.mobile-menu.js');
 ?>
 <!DOCTYPE html>
 <html lang="<?php echo $this->language; ?>" dir="<?php echo $this->direction; ?>">
@@ -57,7 +57,7 @@ $wa->useStyle('template.[template_name].main.css')
 
                 <!-- Navigation -->
                 <?php if ($this->countModules('navigation')) : ?>
-                <nav class="site-navigation" role="navigation" aria-label="<?php echo Text::_('TPL_[TEMPLATE_NAME]_MAIN_MENU'); ?>">
+                <nav class="site-navigation" role="navigation" aria-label="<?php echo Text::_('TPL_AHVH_MAIN_MENU'); ?>">
                     <jdoc:include type="modules" name="navigation" style="none" />
                 </nav>
                 <?php endif; ?>
@@ -84,13 +84,13 @@ $wa->useStyle('template.[template_name].main.css')
                 
                 <h1 class="error-title">
                     <?php if ($this->error->getCode() == 404) : ?>
-                        <?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_PAGE_NOT_FOUND'); ?>
+                        <?php echo Text::_('TPL_AHVH_ERROR_PAGE_NOT_FOUND'); ?>
                     <?php elseif ($this->error->getCode() == 403) : ?>
-                        <?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_ACCESS_FORBIDDEN'); ?>
+                        <?php echo Text::_('TPL_AHVH_ERROR_ACCESS_FORBIDDEN'); ?>
                     <?php elseif ($this->error->getCode() == 500) : ?>
-                        <?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_INTERNAL_SERVER'); ?>
+                        <?php echo Text::_('TPL_AHVH_ERROR_INTERNAL_SERVER'); ?>
                     <?php else : ?>
-                        <?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_OCCURRED'); ?>
+                        <?php echo Text::_('TPL_AHVH_ERROR_OCCURRED'); ?>
                     <?php endif; ?>
                 </h1>
 
@@ -100,16 +100,16 @@ $wa->useStyle('template.[template_name].main.css')
 
                 <div class="error-actions">
                     <a href="<?php echo Uri::root(); ?>" class="btn btn-primary">
-                        <?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_GO_HOME'); ?>
+                        <?php echo Text::_('TPL_AHVH_ERROR_GO_HOME'); ?>
                     </a>
                     <a href="javascript:history.back()" class="btn btn-secondary">
-                        <?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_GO_BACK'); ?>
+                        <?php echo Text::_('TPL_AHVH_ERROR_GO_BACK'); ?>
                     </a>
                 </div>
 
                 <?php if ($app->get('debug')) : ?>
                 <div class="error-debug">
-                    <h2><?php echo Text::_('TPL_[TEMPLATE_NAME]_ERROR_DEBUG_INFO'); ?></h2>
+                    <h2><?php echo Text::_('TPL_AHVH_ERROR_DEBUG_INFO'); ?></h2>
                     <div class="error-backtrace">
                         <?php echo $this->renderBacktrace(); ?>
                     </div>

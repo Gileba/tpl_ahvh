@@ -1,8 +1,8 @@
 /**
- * [Template Name] Template - Mobile Menu Toggle
+ * AHVH Template - Mobile Menu Toggle
  * 
  * @package     Joomla.Site
- * @subpackage  Templates.[template name]
+ * @subpackage  Templates.ahvh
  * @copyright   Copyright (C) 2025 Gileba. All rights reserved.
  * @license     GNU General Public License version 2 or later
  */

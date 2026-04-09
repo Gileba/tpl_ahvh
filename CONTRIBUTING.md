@@ -1,4 +1,4 @@
-# Contributing to [Template Name] Template
+# Contributing to AHVH Template
 
 Thank you for your interest in contributing to this Joomla template!
 
